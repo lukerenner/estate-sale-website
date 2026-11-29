@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-15"
 shopUrl: https://shop.garygermer.com/products/villeroy-boch-acapulco-salt-pepper-shaker-set
 price: "$60.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/villeroy-and-boch-acapulco-mod-bird-and-flower-salt-and-pepper-shaker-set/villeroy-and-boch-acapulco-mod-bird-and-flower-salt-and-pepper-shaker-set-01-900.webp
   srcset900: /assets/images/blog/villeroy-and-boch-acapulco-mod-bird-and-flower-salt-and-pepper-shaker-set/villeroy-and-boch-acapulco-mod-bird-and-flower-salt-and-pepper-shaker-set-01-900.webp

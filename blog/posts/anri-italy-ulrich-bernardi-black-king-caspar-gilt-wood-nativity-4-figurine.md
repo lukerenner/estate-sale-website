@@ -16,7 +16,7 @@ source:
 publishDate: "2026-10-11"
 shopUrl: https://shop.garygermer.com/products/anri-italy-3-wisemen-king-balthasar-ulrich-bernardi-gilt-wood-nativity-4-figurine-1
 price: "$195.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/anri-italy-ulrich-bernardi-black-king-caspar-gilt-wood-nativity-4-figurine/anri-italy-ulrich-bernardi-black-king-caspar-gilt-wood-nativity-4-figurine-01-900.webp
   srcset900: /assets/images/blog/anri-italy-ulrich-bernardi-black-king-caspar-gilt-wood-nativity-4-figurine/anri-italy-ulrich-bernardi-black-king-caspar-gilt-wood-nativity-4-figurine-01-900.webp

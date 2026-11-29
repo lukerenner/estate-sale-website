@@ -1,8 +1,11 @@
 {
-  "ranAt": "2026-11-28T02:19:32.196Z",
+  "ranAt": "2026-11-29T00:10:12.902Z",
   "shop": {
     "created": [],
-    "updatedSold": [],
+    "updatedSold": [
+      "anri-italy-ulrich-bernardi-black-king-caspar-gilt-wood-nativity-4-figurine.md",
+      "villeroy-and-boch-acapulco-mod-bird-and-flower-salt-and-pepper-shaker-set.md"
+    ],
     "updatedAvailable": [],
     "soldUnknown": [],
     "skippedExisting": [
@@ -41,7 +44,6 @@
       "antique-18-19th-c-indonesian-malay-curved-dagger-intricately-9-1-2",
       "antique-18-19th-c-indonesian-keris-kris-damascus-short-sword-intricately-12-1-2",
       "antique-18-19th-c-indonesian-keris-kris-damascus-short-sword-intricately-11",
-      "villeroy-boch-acapulco-salt-pepper-shaker-set",
       "villeroy-boch-acapulco-creamer-pitcher-with-lid",
       "villeroy-boch-acapulco-5-cereal-bowl-set",
       "villeroy-boch-acapulco-cream-soup-cup-saucer",
