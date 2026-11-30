@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-05"
 shopUrl: https://shop.garygermer.com/products/german-antler-handle-wood-walking-tippling-stick-cane-with-hidden-cork-screw
 price: "$275.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/german-stag-antler-handle-walking-tippling-stick-cane-with-hidden-cork-screw/german-stag-antler-handle-walking-tippling-stick-cane-with-hidden-cork-screw-01-900.webp
   srcset900: /assets/images/blog/german-stag-antler-handle-walking-tippling-stick-cane-with-hidden-cork-screw/german-stag-antler-handle-walking-tippling-stick-cane-with-hidden-cork-screw-01-900.webp
