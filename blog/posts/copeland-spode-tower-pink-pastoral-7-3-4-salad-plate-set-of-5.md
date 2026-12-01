@@ -16,7 +16,7 @@ source:
 publishDate: "2026-09-03"
 shopUrl: https://shop.garygermer.com/products/copeland-spode-tower-plate-set
 price: "$70.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/copeland-spode-tower-pink-pastoral-7-3-4-salad-plate-set-of-5/copeland-spode-tower-pink-pastoral-7-3-4-salad-plate-set-of-5-01-900.webp
   srcset900: /assets/images/blog/copeland-spode-tower-pink-pastoral-7-3-4-salad-plate-set-of-5/copeland-spode-tower-pink-pastoral-7-3-4-salad-plate-set-of-5-01-900.webp
