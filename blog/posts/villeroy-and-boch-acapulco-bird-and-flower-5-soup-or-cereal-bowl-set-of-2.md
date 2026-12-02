@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-15"
 shopUrl: https://shop.garygermer.com/products/villeroy-boch-acapulco-5-cereal-bowl-set
 price: "$75.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/villeroy-and-boch-acapulco-bird-and-flower-5-soup-or-cereal-bowl-set-of-2/villeroy-and-boch-acapulco-bird-and-flower-5-soup-or-cereal-bowl-set-of-2-01-900.webp
   srcset900: /assets/images/blog/villeroy-and-boch-acapulco-bird-and-flower-5-soup-or-cereal-bowl-set-of-2/villeroy-and-boch-acapulco-bird-and-flower-5-soup-or-cereal-bowl-set-of-2-01-900.webp

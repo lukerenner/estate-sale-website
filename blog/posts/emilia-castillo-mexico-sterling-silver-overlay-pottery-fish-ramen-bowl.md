@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-01"
 shopUrl: https://shop.garygermer.com/products/emilia-castillo-mexico-sterling-silver-overlay-pottery-fish-ramen-bowl
 price: "$375.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/emilia-castillo-mexico-sterling-silver-overlay-pottery-fish-ramen-bowl/emilia-castillo-mexico-sterling-silver-overlay-pottery-fish-ramen-bowl-01-900.webp
   srcset900: /assets/images/blog/emilia-castillo-mexico-sterling-silver-overlay-pottery-fish-ramen-bowl/emilia-castillo-mexico-sterling-silver-overlay-pottery-fish-ramen-bowl-01-900.webp
