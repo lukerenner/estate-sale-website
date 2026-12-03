@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-01"
 shopUrl: https://shop.garygermer.com/products/david-manuel-oregon-bronze-native-american-horse-sculpture
 price: "$1475.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/david-manuel-oregon-bronze-little-joe-winters-wind-native-american-horse-sculpture/david-manuel-oregon-bronze-little-joe-winters-wind-native-american-horse-sculpture-01-900.webp
   srcset900: /assets/images/blog/david-manuel-oregon-bronze-little-joe-winters-wind-native-american-horse-sculpture/david-manuel-oregon-bronze-little-joe-winters-wind-native-american-horse-sculpture-01-900.webp

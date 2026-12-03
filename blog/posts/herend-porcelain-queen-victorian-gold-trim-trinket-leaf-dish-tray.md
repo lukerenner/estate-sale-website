@@ -16,7 +16,7 @@ source:
 publishDate: "2026-09-28"
 shopUrl: https://shop.garygermer.com/products/herend-hungary-porcelain-trinket-dish-tray
 price: "$65.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/herend-porcelain-queen-victorian-gold-trim-trinket-leaf-dish-tray/herend-porcelain-queen-victorian-gold-trim-trinket-leaf-dish-tray-01-900.webp
   srcset900: /assets/images/blog/herend-porcelain-queen-victorian-gold-trim-trinket-leaf-dish-tray/herend-porcelain-queen-victorian-gold-trim-trinket-leaf-dish-tray-01-900.webp

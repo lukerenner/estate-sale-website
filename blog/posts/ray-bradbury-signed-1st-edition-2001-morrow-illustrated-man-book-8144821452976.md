@@ -16,7 +16,7 @@ source:
 publishDate: "2026-10-08"
 shopUrl: https://shop.garygermer.com/products/ray-bradbury-signed-1st-edition-2001-morrow-illustrated-man-book-1
 price: "$80.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/ray-bradbury-signed-1st-edition-2001-morrow-illustrated-man-book-8144821452976/ray-bradbury-signed-1st-edition-2001-morrow-illustrated-man-book-8144821452976-01-900.webp
   srcset900: /assets/images/blog/ray-bradbury-signed-1st-edition-2001-morrow-illustrated-man-book-8144821452976/ray-bradbury-signed-1st-edition-2001-morrow-illustrated-man-book-8144821452976-01-900.webp

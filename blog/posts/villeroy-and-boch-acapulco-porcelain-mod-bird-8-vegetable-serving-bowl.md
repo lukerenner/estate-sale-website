@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-22"
 shopUrl: https://shop.garygermer.com/products/villeroy-boch-acapulco-mod-bird-colorful-flower-serving-bowl
 price: "$60.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/villeroy-and-boch-acapulco-porcelain-mod-bird-8-vegetable-serving-bowl/villeroy-and-boch-acapulco-porcelain-mod-bird-8-vegetable-serving-bowl-01-900.webp
   srcset900: /assets/images/blog/villeroy-and-boch-acapulco-porcelain-mod-bird-8-vegetable-serving-bowl/villeroy-and-boch-acapulco-porcelain-mod-bird-8-vegetable-serving-bowl-01-900.webp
