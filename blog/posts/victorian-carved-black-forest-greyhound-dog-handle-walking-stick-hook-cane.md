@@ -16,7 +16,7 @@ source:
 publishDate: "2026-10-11"
 shopUrl: https://shop.garygermer.com/products/carved-wood-dog-or-wolf-head-walking-stick-hook-cane
 price: "$225.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/victorian-carved-black-forest-greyhound-dog-handle-walking-stick-hook-cane/victorian-carved-black-forest-greyhound-dog-handle-walking-stick-hook-cane-01-900.webp
   srcset900: /assets/images/blog/victorian-carved-black-forest-greyhound-dog-handle-walking-stick-hook-cane/victorian-carved-black-forest-greyhound-dog-handle-walking-stick-hook-cane-01-900.webp
