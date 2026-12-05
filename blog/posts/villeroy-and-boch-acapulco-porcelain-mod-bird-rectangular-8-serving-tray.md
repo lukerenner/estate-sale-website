@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-22"
 shopUrl: https://shop.garygermer.com/products/villeroy-boch-acapulco-porcelain-mod-bird-rectangular-tray
 price: "$45.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/villeroy-and-boch-acapulco-porcelain-mod-bird-rectangular-8-serving-tray/villeroy-and-boch-acapulco-porcelain-mod-bird-rectangular-8-serving-tray-01-900.webp
   srcset900: /assets/images/blog/villeroy-and-boch-acapulco-porcelain-mod-bird-rectangular-8-serving-tray/villeroy-and-boch-acapulco-porcelain-mod-bird-rectangular-8-serving-tray-01-900.webp
