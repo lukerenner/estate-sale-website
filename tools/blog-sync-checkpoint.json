@@ -1,9 +1,20 @@
 {
-  "ranAt": "2026-12-05T03:43:43.362Z",
+  "ranAt": "2026-12-06T02:23:57.757Z",
   "shop": {
     "created": [
-      "spode-england-christmas-tree-garland-square-8-3-4-salad-plate-set-of-4",
-      "spode-christmas-tree-green-trim-coffee-cup-mug-set-of-4-england-s3324-t",
+      "tiffany-and-co-sterling-silver-ring-trinket-gift-present-box-or-pill-holder",
+      "spode-england-christmas-tree-salad-plate-set-of-4-england-s3324-b",
+      "spode-england-christmas-tree-square-8-1-4-salad-plate-england-s3324-i",
+      "patinated-bronze-shiva-sculpture",
+      "bronze-asian-scholar-on-horseback-wildwood-table-lamp",
+      "bronze-koi-fish-wildwood-table-lamp"
+    ],
+    "updatedSold": [],
+    "updatedAvailable": [],
+    "soldUnknown": [],
+    "skippedExisting": [
+      "spode-christmas-tree-garland-square-8-3-4-salad-plate-set",
+      "spode-christmas-tree-coffee-cup-mug-england-s3324-t",
       "nice-the-beatles-hear-the-beatles-tell-all-stereo-vj-records-vinyl-record",
       "nice-bob-dylan-hanging-in-the-balance-bootleg-2x-vinyl-record",
       "nice-the-beatles-codename-russia-twickenham-studios-recordings-bootleg-vinyl-record",
@@ -11,28 +22,19 @@
       "nice-john-lennon-the-lost-lennon-tapes-volume-thirty-three-bootleg-colored-vinyl-record",
       "nice-john-lennon-the-lost-lennon-tapes-volume-thirty-four-bootleg-colored-vinyl-record",
       "nice-john-lennon-the-lost-lennon-tapes-volume-thirty-five-bootleg-colored-vinyl-record",
-      "spode-christmas-tree-green-trim-candy-dish-england-s3324-l",
-      "spode-england-christmas-tree-stemmed-goblet-or-chalice",
-      "spode-christmas-tree-ogee-candy-serving-dish-england-s3324-m",
+      "spode-christmas-tree-candy-serving-dish-england-s3324-l",
+      "spode-christmas-tree",
+      "spode-christmas-tree-candy-serving-dish",
       "nice-john-lennon-the-lost-lennon-tapes-volume-thirty-two-bootleg-vinyl-record",
       "nice-john-lennon-the-lost-lennon-tapes-volume-twenty-three-bootleg-vinyl-record",
-      "nice-john-lennon-the-lost-lennon-tapes-volume-twenty-seven-bootleg-colored-vinyl-record",
+      "nice-john-lennon-the-lost-lennon-tapes-volume-twenty-seven-bootleg-vinyl-record",
       "nice-the-rolling-stones-self-titled-mono-lk-4605-first-uk-pressing-vinyl-record",
-      "villeroy-and-boch-acapulco-bird-and-flower-10-1-4-dinner-plate-set-of-2",
+      "villeroy-boch-acapulco-bird-flower-10-1-4-dinner-plate-set-of-2",
       "nice-rare-van-morrison-pioneers-in-music-show-25-live-1986-bootleg-vinyl-record",
       "nice-the-rolling-stones-madison-live-at-msg-1972-bootleg-vinyl-record",
-      "nice-the-rolling-stones-reggae-n-roll-part-1-bootleg-vinyl-record",
+      "nice-the-rolling-stones-reggaenroll-part-1-bootleg-vinyl-record",
       "nice-bob-dylan-sink-or-swim-bootleg-2x-lp-vinyl-record",
       "nice-rare-tmoq-bob-dylan-stealin-volume-2-bootleg-vinyl-record",
-      "ray-bradbury-hand-signed-life-chronicles-1st-edition-2005-coa-hardcover-book"
-    ],
-    "updatedSold": [
-      "joe-burrow-western-lost-and-found-bronze-horse-and-cowboy-sculpture.md",
-      "villeroy-and-boch-acapulco-porcelain-mod-bird-rectangular-8-serving-tray.md"
-    ],
-    "updatedAvailable": [],
-    "soldUnknown": [],
-    "skippedExisting": [
       "nice-rare-the-rolling-stones-some-tattoos-german-collectors-edition-splatter-colored-bootleg-vinyl-record",
       "sealed-bob-dylan-lost-and-found-collectors-edition-live-archive-series-4lp-splatter-colored-bootleg-vinyl-record",
       "sealed-bob-dylan-and-the-rolling-thunder-review-lethal-dose-bootleg-vinyl-record",
@@ -230,7 +232,8 @@
       "elk-sterling-silver-turquoise-totem",
       "acoma-pot",
       "michael-native-american-bear-fetish",
-      "polymer-clay-ram-sculpture"
+      "polymer-clay-ram-sculpture",
+      "ray-bradbury-signed-first-edition-2006-with-coa-hardcover-book"
     ]
   },
   "video": {
