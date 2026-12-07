@@ -16,7 +16,7 @@ source:
 publishDate: "2026-10-15"
 shopUrl: https://shop.garygermer.com/products/man-with-beard-bronze-handle-walking-stick-cane
 price: "$275.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/bronze-bearded-man-figural-scholar-handle-antique-wood-walking-stick-cane/bronze-bearded-man-figural-scholar-handle-antique-wood-walking-stick-cane-01-900.webp
   srcset900: /assets/images/blog/bronze-bearded-man-figural-scholar-handle-antique-wood-walking-stick-cane/bronze-bearded-man-figural-scholar-handle-antique-wood-walking-stick-cane-01-900.webp
