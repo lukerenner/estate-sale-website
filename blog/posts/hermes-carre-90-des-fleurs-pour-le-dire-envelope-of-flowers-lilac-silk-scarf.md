@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-06"
 shopUrl: https://shop.garygermer.com/products/hermes-carre-letter-of-flowers-lilac-silk-scarf
 price: "$150.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/hermes-carre-90-des-fleurs-pour-le-dire-envelope-of-flowers-lilac-silk-scarf/hermes-carre-90-des-fleurs-pour-le-dire-envelope-of-flowers-lilac-silk-scarf-01-900.webp
   srcset900: /assets/images/blog/hermes-carre-90-des-fleurs-pour-le-dire-envelope-of-flowers-lilac-silk-scarf/hermes-carre-90-des-fleurs-pour-le-dire-envelope-of-flowers-lilac-silk-scarf-01-900.webp

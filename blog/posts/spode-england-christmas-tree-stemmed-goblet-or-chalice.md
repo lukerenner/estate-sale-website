@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-04"
 shopUrl: https://shop.garygermer.com/products/spode-christmas-tree
 price: "$125.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/spode-england-christmas-tree-stemmed-goblet-or-chalice/spode-england-christmas-tree-stemmed-goblet-or-chalice-01-900.webp
   srcset900: /assets/images/blog/spode-england-christmas-tree-stemmed-goblet-or-chalice/spode-england-christmas-tree-stemmed-goblet-or-chalice-01-900.webp

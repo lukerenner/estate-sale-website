@@ -16,7 +16,7 @@ source:
 publishDate: "2026-10-04"
 shopUrl: https://shop.garygermer.com/products/steinbach-drummer-nutcracker
 price: "$65.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/steinbach-germany-toy-soldier-drummer-boy-incense-burner-pipe-smoker/steinbach-germany-toy-soldier-drummer-boy-incense-burner-pipe-smoker-01-900.webp
   srcset900: /assets/images/blog/steinbach-germany-toy-soldier-drummer-boy-incense-burner-pipe-smoker/steinbach-germany-toy-soldier-drummer-boy-incense-burner-pipe-smoker-01-900.webp

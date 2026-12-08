@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-13"
 shopUrl: https://shop.garygermer.com/products/antique-18-19th-c-indonesian-keris-kris-damascus-short-sword-intricately-21
 price: "$350.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/antique-18-19th-c-indonesian-keris-kris-damascus-short-sword-intricately-15-8168133787824/antique-18-19th-c-indonesian-keris-kris-damascus-short-sword-intricately-15-8168133787824-01-900.webp
   srcset900: /assets/images/blog/antique-18-19th-c-indonesian-keris-kris-damascus-short-sword-intricately-15-8168133787824/antique-18-19th-c-indonesian-keris-kris-damascus-short-sword-intricately-15-8168133787824-01-900.webp
