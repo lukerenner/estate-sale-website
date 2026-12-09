@@ -16,7 +16,7 @@ source:
 publishDate: "2026-07-30"
 shopUrl: https://shop.garygermer.com/products/deer-walking-stick-cane
 price: "$125.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/deer-stag-head-carved-wood-handle-vintage-walking-stick-cane/deer-stag-head-carved-wood-handle-vintage-walking-stick-cane-01-900.webp
   srcset900: /assets/images/blog/deer-stag-head-carved-wood-handle-vintage-walking-stick-cane/deer-stag-head-carved-wood-handle-vintage-walking-stick-cane-01-900.webp

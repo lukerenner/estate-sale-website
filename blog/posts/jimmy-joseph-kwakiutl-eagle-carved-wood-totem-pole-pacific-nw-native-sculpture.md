@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-14"
 shopUrl: https://shop.garygermer.com/products/jimmy-joseph-kwakiutl-eagle-carved-wood-totem-pole-sculpture
 price: "$850.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/jimmy-joseph-kwakiutl-eagle-carved-wood-totem-pole-pacific-nw-native-sculpture/jimmy-joseph-kwakiutl-eagle-carved-wood-totem-pole-pacific-nw-native-sculpture-01-900.webp
   srcset900: /assets/images/blog/jimmy-joseph-kwakiutl-eagle-carved-wood-totem-pole-pacific-nw-native-sculpture/jimmy-joseph-kwakiutl-eagle-carved-wood-totem-pole-pacific-nw-native-sculpture-01-900.webp

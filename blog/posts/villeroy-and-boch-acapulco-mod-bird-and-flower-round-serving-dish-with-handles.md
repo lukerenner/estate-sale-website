@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-20"
 shopUrl: https://shop.garygermer.com/products/villeroy-boch-acapulco-mod-bird-flower-round-serving-dish-with-handles
 price: "$60.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/villeroy-and-boch-acapulco-mod-bird-and-flower-round-serving-dish-with-handles/villeroy-and-boch-acapulco-mod-bird-and-flower-round-serving-dish-with-handles-01-900.webp
   srcset900: /assets/images/blog/villeroy-and-boch-acapulco-mod-bird-and-flower-round-serving-dish-with-handles/villeroy-and-boch-acapulco-mod-bird-and-flower-round-serving-dish-with-handles-01-900.webp

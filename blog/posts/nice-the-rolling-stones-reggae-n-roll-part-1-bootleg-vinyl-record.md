@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-04"
 shopUrl: https://shop.garygermer.com/products/nice-the-rolling-stones-reggaenroll-part-1-bootleg-vinyl-record
 price: "$85.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/nice-the-rolling-stones-reggae-n-roll-part-1-bootleg-vinyl-record/nice-the-rolling-stones-reggae-n-roll-part-1-bootleg-vinyl-record-01-900.webp
   srcset900: /assets/images/blog/nice-the-rolling-stones-reggae-n-roll-part-1-bootleg-vinyl-record/nice-the-rolling-stones-reggae-n-roll-part-1-bootleg-vinyl-record-01-900.webp
