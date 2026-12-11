@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-20"
 shopUrl: https://shop.garygermer.com/products/carved-deer-antler-grim-reaper-hidden-blade-folk-art-walking-stick-cane
 price: "$450.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/carved-deer-antler-grim-reaper-face-hidden-blade-folk-art-walking-stick-cane/carved-deer-antler-grim-reaper-face-hidden-blade-folk-art-walking-stick-cane-01-900.webp
   srcset900: /assets/images/blog/carved-deer-antler-grim-reaper-face-hidden-blade-folk-art-walking-stick-cane/carved-deer-antler-grim-reaper-face-hidden-blade-folk-art-walking-stick-cane-01-900.webp

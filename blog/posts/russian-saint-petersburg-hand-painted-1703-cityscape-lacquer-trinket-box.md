@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-01"
 shopUrl: https://shop.garygermer.com/products/russian-saint-petersburg-lacquer-box
 price: "$150.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/russian-saint-petersburg-hand-painted-1703-cityscape-lacquer-trinket-box/russian-saint-petersburg-hand-painted-1703-cityscape-lacquer-trinket-box-01-900.webp
   srcset900: /assets/images/blog/russian-saint-petersburg-hand-painted-1703-cityscape-lacquer-trinket-box/russian-saint-petersburg-hand-painted-1703-cityscape-lacquer-trinket-box-01-900.webp

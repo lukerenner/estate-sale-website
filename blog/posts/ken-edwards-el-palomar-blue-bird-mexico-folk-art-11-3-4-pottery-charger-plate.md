@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-07"
 shopUrl: https://shop.garygermer.com/products/ken-edwards-el-palomar-blue-bird-flower-mexican-folk-art-11-3-4-pottery-platter-1
 price: "$85.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/ken-edwards-el-palomar-blue-bird-mexico-folk-art-11-3-4-pottery-charger-plate/ken-edwards-el-palomar-blue-bird-mexico-folk-art-11-3-4-pottery-charger-plate-01-900.webp
   srcset900: /assets/images/blog/ken-edwards-el-palomar-blue-bird-mexico-folk-art-11-3-4-pottery-charger-plate/ken-edwards-el-palomar-blue-bird-mexico-folk-art-11-3-4-pottery-charger-plate-01-900.webp

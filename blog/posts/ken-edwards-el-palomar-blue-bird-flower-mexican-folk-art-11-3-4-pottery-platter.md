@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-07"
 shopUrl: https://shop.garygermer.com/products/ken-edwards-el-palomar-blue-bird-tonala-mexico-stoneware-pottery-plate
 price: "$85.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/ken-edwards-el-palomar-blue-bird-flower-mexican-folk-art-11-3-4-pottery-platter/ken-edwards-el-palomar-blue-bird-flower-mexican-folk-art-11-3-4-pottery-platter-01-900.webp
   srcset900: /assets/images/blog/ken-edwards-el-palomar-blue-bird-flower-mexican-folk-art-11-3-4-pottery-platter/ken-edwards-el-palomar-blue-bird-flower-mexican-folk-art-11-3-4-pottery-platter-01-900.webp

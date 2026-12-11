@@ -16,7 +16,7 @@ source:
 publishDate: "2026-09-20"
 shopUrl: https://shop.garygermer.com/products/lalique-green-crystal-art-deco-logo-necklace-with-pin-in-original-box
 price: "$250.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/lalique-green-crystal-art-deco-style-logo-necklace-brooch-pin-in-original-box/lalique-green-crystal-art-deco-style-logo-necklace-brooch-pin-in-original-box-01-900.webp
   srcset900: /assets/images/blog/lalique-green-crystal-art-deco-style-logo-necklace-brooch-pin-in-original-box/lalique-green-crystal-art-deco-style-logo-necklace-brooch-pin-in-original-box-01-900.webp

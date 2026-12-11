@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-04"
 shopUrl: https://shop.garygermer.com/products/nice-john-lennon-the-lost-lennon-tapes-volume-thirty-four-bootleg-colored-vinyl-record
 price: "$50.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/nice-john-lennon-the-lost-lennon-tapes-volume-thirty-four-bootleg-colored-vinyl-record/nice-john-lennon-the-lost-lennon-tapes-volume-thirty-four-bootleg-colored-vinyl-record-01-900.webp
   srcset900: /assets/images/blog/nice-john-lennon-the-lost-lennon-tapes-volume-thirty-four-bootleg-colored-vinyl-record/nice-john-lennon-the-lost-lennon-tapes-volume-thirty-four-bootleg-colored-vinyl-record-01-900.webp
