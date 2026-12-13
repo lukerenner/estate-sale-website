@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-06"
 shopUrl: https://shop.garygermer.com/products/hermes-carre-90-flora-graeca-pink-silk-scarf
 price: "$175.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/hermes-carre-90-flora-graeca-greek-flower-pink-silk-scarf/hermes-carre-90-flora-graeca-greek-flower-pink-silk-scarf-01-900.webp
   srcset900: /assets/images/blog/hermes-carre-90-flora-graeca-greek-flower-pink-silk-scarf/hermes-carre-90-flora-graeca-greek-flower-pink-silk-scarf-01-900.webp

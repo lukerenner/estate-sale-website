@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-06"
 shopUrl: https://shop.garygermer.com/products/alebrije-carved-wood-bug-mexican-folk-art-sculpture
 price: "$195.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/alebrije-carved-wood-bug-mexican-folk-art-sculpture/alebrije-carved-wood-bug-mexican-folk-art-sculpture-01-900.webp
   srcset900: /assets/images/blog/alebrije-carved-wood-bug-mexican-folk-art-sculpture/alebrije-carved-wood-bug-mexican-folk-art-sculpture-01-900.webp

@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-04"
 shopUrl: https://shop.garygermer.com/products/spode-christmas-tree-coffee-cup-mug-england-s3324-t
 price: "$40.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/spode-christmas-tree-green-trim-coffee-cup-mug-set-of-4-england-s3324-t/spode-christmas-tree-green-trim-coffee-cup-mug-set-of-4-england-s3324-t-01-900.webp
   srcset900: /assets/images/blog/spode-christmas-tree-green-trim-coffee-cup-mug-set-of-4-england-s3324-t/spode-christmas-tree-green-trim-coffee-cup-mug-set-of-4-england-s3324-t-01-900.webp

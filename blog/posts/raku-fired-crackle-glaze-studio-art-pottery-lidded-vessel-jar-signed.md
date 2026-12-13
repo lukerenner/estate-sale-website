@@ -16,7 +16,7 @@ source:
 publishDate: "2026-07-16"
 shopUrl: https://shop.garygermer.com/products/raku-fired-crackle-glaze-studio-art-pottery-lidded-vessel-jar-signed
 price: "$175.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/raku-fired-crackle-glaze-studio-art-pottery-lidded-vessel-jar-signed/raku-fired-crackle-glaze-studio-art-pottery-lidded-vessel-jar-signed-01-900.webp
   srcset900: /assets/images/blog/raku-fired-crackle-glaze-studio-art-pottery-lidded-vessel-jar-signed/raku-fired-crackle-glaze-studio-art-pottery-lidded-vessel-jar-signed-01-900.webp

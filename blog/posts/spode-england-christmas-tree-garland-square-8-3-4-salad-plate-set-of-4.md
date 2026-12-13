@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-04"
 shopUrl: https://shop.garygermer.com/products/spode-christmas-tree-garland-square-8-3-4-salad-plate-set
 price: "$70.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/spode-england-christmas-tree-garland-square-8-3-4-salad-plate-set-of-4/spode-england-christmas-tree-garland-square-8-3-4-salad-plate-set-of-4-01-900.webp
   srcset900: /assets/images/blog/spode-england-christmas-tree-garland-square-8-3-4-salad-plate-set-of-4/spode-england-christmas-tree-garland-square-8-3-4-salad-plate-set-of-4-01-900.webp
