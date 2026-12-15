@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-07"
 shopUrl: https://shop.garygermer.com/products/philip-and-kelvin-laverne-side-table
 price: "$7950.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/philip-and-kelvin-laverne-tao-end-table/philip-and-kelvin-laverne-tao-end-table-01-900.webp
   srcset900: /assets/images/blog/philip-and-kelvin-laverne-tao-end-table/philip-and-kelvin-laverne-tao-end-table-01-900.webp

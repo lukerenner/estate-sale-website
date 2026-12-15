@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-05"
 shopUrl: https://shop.garygermer.com/products/spode-england-christmas-tree-square-8-1-4-plate-england-s3324-i
 price: "$24.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/spode-england-christmas-tree-square-8-1-4-salad-plate-england-s3324-i/spode-england-christmas-tree-square-8-1-4-salad-plate-england-s3324-i-01-900.webp
   srcset900: /assets/images/blog/spode-england-christmas-tree-square-8-1-4-salad-plate-england-s3324-i/spode-england-christmas-tree-square-8-1-4-salad-plate-england-s3324-i-01-900.webp
