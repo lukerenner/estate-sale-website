@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-05"
 shopUrl: https://shop.garygermer.com/products/spode-england-christmas-tree-garland-salad-plate-set-of-4
 price: "$50.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/spode-england-christmas-tree-salad-plate-set-of-4-england-s3324-b/spode-england-christmas-tree-salad-plate-set-of-4-england-s3324-b-01-900.webp
   srcset900: /assets/images/blog/spode-england-christmas-tree-salad-plate-set-of-4-england-s3324-b/spode-england-christmas-tree-salad-plate-set-of-4-england-s3324-b-01-900.webp
