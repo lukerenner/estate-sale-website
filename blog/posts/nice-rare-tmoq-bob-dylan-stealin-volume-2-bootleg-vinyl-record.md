@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-04"
 shopUrl: https://shop.garygermer.com/products/nice-rare-tmoq-bob-dylan-stealin-volume-2-bootleg-vinyl-record
 price: "$250.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/nice-rare-tmoq-bob-dylan-stealin-volume-2-bootleg-vinyl-record/nice-rare-tmoq-bob-dylan-stealin-volume-2-bootleg-vinyl-record-01-900.webp
   srcset900: /assets/images/blog/nice-rare-tmoq-bob-dylan-stealin-volume-2-bootleg-vinyl-record/nice-rare-tmoq-bob-dylan-stealin-volume-2-bootleg-vinyl-record-01-900.webp

@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-04"
 shopUrl: https://shop.garygermer.com/products/nice-bob-dylan-sink-or-swim-bootleg-2x-lp-vinyl-record
 price: "$60.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/nice-bob-dylan-sink-or-swim-bootleg-2x-lp-vinyl-record/nice-bob-dylan-sink-or-swim-bootleg-2x-lp-vinyl-record-01-900.webp
   srcset900: /assets/images/blog/nice-bob-dylan-sink-or-swim-bootleg-2x-lp-vinyl-record/nice-bob-dylan-sink-or-swim-bootleg-2x-lp-vinyl-record-01-900.webp

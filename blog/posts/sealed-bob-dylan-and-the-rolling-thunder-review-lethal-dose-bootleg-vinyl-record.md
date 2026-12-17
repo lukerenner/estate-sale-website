@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-03"
 shopUrl: https://shop.garygermer.com/products/sealed-bob-dylan-and-the-rolling-thunder-review-lethal-dose-bootleg-vinyl-record
 price: "$55.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/sealed-bob-dylan-and-the-rolling-thunder-review-lethal-dose-bootleg-vinyl-record/sealed-bob-dylan-and-the-rolling-thunder-review-lethal-dose-bootleg-vinyl-record-01-900.webp
   srcset900: /assets/images/blog/sealed-bob-dylan-and-the-rolling-thunder-review-lethal-dose-bootleg-vinyl-record/sealed-bob-dylan-and-the-rolling-thunder-review-lethal-dose-bootleg-vinyl-record-01-900.webp

@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-30"
 shopUrl: https://shop.garygermer.com/products/milagros-mexico-folk-art-nailed-charms-guardian-angel-cherub-cross
 price: "$95.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/milagros-mexico-folk-art-nailed-charms-guardian-angel-cherub-cross/milagros-mexico-folk-art-nailed-charms-guardian-angel-cherub-cross-01-900.webp
   srcset900: /assets/images/blog/milagros-mexico-folk-art-nailed-charms-guardian-angel-cherub-cross/milagros-mexico-folk-art-nailed-charms-guardian-angel-cherub-cross-01-900.webp
