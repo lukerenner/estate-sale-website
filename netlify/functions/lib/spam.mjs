@@ -93,6 +93,10 @@ const SPAM_TERMS = [
   "payday", "quick loan", "credit repair", "debt relief",
   "rank your", "first page of google", "traffic to your", "increase sales",
   "marketing offer", "promo code", "click here", "unsubscribe here",
+  // Dec 2026: an SEO-agency pitch got through with a Turnstile pass.
+  "internet marketing", "digital marketing", "ppc", "organic traffic",
+  "organic search", "site analysis", "off-page", "sponsored listings",
+  "top rankings", "link popularity",
 ];
 const SPAM_TERM_RE = new RegExp(
   `\\b(?:${SPAM_TERMS.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})\\b`,
@@ -169,6 +173,19 @@ export function looksLikeSpam(fd) {
   // It survives only as one point of corroboration below.
   const links = countLinks(message);
 
+  return looksLikePitch(fd, links);
+}
+
+// The subset of checks that still runs on a Turnstile pass. A pass proves a
+// real browser, not a real customer: people paid to paste sales pitches
+// (SEO agencies, link sellers) pass it. Markup and spam vocabulary are
+// language-neutral and were tuned against six years of genuine inquiries, so
+// they're safe to apply to everyone; the language checks above are not.
+export function looksLikePitch(fd, links = countLinks(String(fd.get("message") || ""))) {
+  const message = String(fd.get("message") || "");
+  const name = [fd.get("first_name"), fd.get("last_name"), fd.get("name")]
+    .filter(Boolean).map(String).join(" ");
+  if (MARKUP.test(message) || MARKUP.test(name)) return "markup in text field";
   // Distinct terms, so one word repeated five times isn't five hits.
   const hits = new Set((`${name} ${message}`.match(SPAM_TERM_RE) || []).map((t) => t.toLowerCase()));
   if (hits.size + (links >= 2 ? 1 : 0) >= 2) return "spam vocabulary";

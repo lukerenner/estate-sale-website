@@ -72,9 +72,11 @@ function log so false positives are findable.
    text, link stuffing, markup in text fields, spam vocabulary, plus a
    per-IP burst limit.
 
-A Turnstile pass skips layers 3 and 4: Cloudflare has already vouched for
-the browser, so a genuine customer writing in from abroad isn't judged on
-language. The heuristics only run when there's no token to go on (no
+A Turnstile pass skips layer 3 and the language checks in layer 4:
+Cloudflare has already vouched for the browser, so a genuine customer writing
+in from abroad isn't judged on language. Markup and spam vocabulary
+(`looksLikePitch`) still run on a pass, since a human pasting an SEO pitch
+passes Turnstile (one did, Dec 2026). The heuristics only run when there's no token to go on (no
 Turnstile configured, JavaScript off, or Cloudflare unreachable).
 
 ## Deployment

@@ -1,5 +1,5 @@
 import { createRecord, updateRecord, uploadAttachment, findContactByEmail, createContact, updateContact } from "./lib/airtable.mjs";
-import { isOffSite, looksLikeSpam, isRateLimited } from "./lib/spam.mjs";
+import { isOffSite, looksLikeSpam, looksLikePitch, isRateLimited } from "./lib/spam.mjs";
 import { verify as verifyTurnstile, TOKEN_FIELD as TURNSTILE_FIELD } from "./lib/turnstile.mjs";
 
 const PHOTOS_FIELD = "Photos";
@@ -238,8 +238,10 @@ export default async (req) => {
   // Turnstile first: a token Cloudflare vouches for means a real browser on
   // a real page of ours, which makes the off-site header check redundant and
   // the content heuristics unnecessarily risky — a genuine customer writing
-  // in from abroad shouldn't be dropped for it. So a pass skips straight to
-  // validation, and only the honeypot above still applies.
+  // in from abroad shouldn't be dropped for it. So a pass skips the origin
+  // and language checks; only the honeypot and looksLikePitch (markup and
+  // spam vocabulary, which a paid human pasting an SEO pitch still trips)
+  // still apply.
   //
   // "skipped" (no secret configured, no token from a no-JS visitor, or
   // Cloudflare unreachable) falls through to the heuristics in lib/spam.mjs,
@@ -264,7 +266,7 @@ export default async (req) => {
     turnstile === "fail"
       ? "failed the Turnstile check"
       : turnstile === "pass"
-        ? null
+        ? looksLikePitch(formData)
         : (isOffSite(req) && "submitted from outside the site") ||
           looksLikeSpam(formData) ||
           (isRateLimited(req) && "too many submissions from one address");
