@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-03"
 shopUrl: https://shop.garygermer.com/products/sealed-bob-dylan-lost-and-found-collectors-edition-live-archive-series-4lp-splatter-colored-bootleg-vinyl-record
 price: "$175.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/nice-bob-dylan-lost-and-found-collectors-edition-live-archive-series-4lp-splatter-colored-bootleg-vinyl-record/nice-bob-dylan-lost-and-found-collectors-edition-live-archive-series-4lp-splatter-colored-bootleg-vinyl-record-01-900.webp
   srcset900: /assets/images/blog/nice-bob-dylan-lost-and-found-collectors-edition-live-archive-series-4lp-splatter-colored-bootleg-vinyl-record/nice-bob-dylan-lost-and-found-collectors-edition-live-archive-series-4lp-splatter-colored-bootleg-vinyl-record-01-900.webp

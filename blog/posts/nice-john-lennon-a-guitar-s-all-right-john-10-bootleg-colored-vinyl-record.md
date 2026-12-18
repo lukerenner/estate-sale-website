@@ -16,7 +16,7 @@ source:
 publishDate: "2026-09-16"
 shopUrl: https://shop.garygermer.com/products/nice-john-lennon-a-guitars-all-right-john-10-bootleg-colored-vinyl-record
 price: "$55.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/nice-john-lennon-a-guitar-s-all-right-john-10-bootleg-colored-vinyl-record/nice-john-lennon-a-guitar-s-all-right-john-10-bootleg-colored-vinyl-record-01-900.webp
   srcset900: /assets/images/blog/nice-john-lennon-a-guitar-s-all-right-john-10-bootleg-colored-vinyl-record/nice-john-lennon-a-guitar-s-all-right-john-10-bootleg-colored-vinyl-record-01-900.webp

@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-13"
 shopUrl: https://shop.garygermer.com/products/black-lacquer-chinese-corner-cabinet-with-inlaid-stone
 price: "$350.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/black-lacquer-chinese-corner-cabinet-with-inlaid-stone/black-lacquer-chinese-corner-cabinet-with-inlaid-stone-01-900.webp
   srcset900: /assets/images/blog/black-lacquer-chinese-corner-cabinet-with-inlaid-stone/black-lacquer-chinese-corner-cabinet-with-inlaid-stone-01-900.webp

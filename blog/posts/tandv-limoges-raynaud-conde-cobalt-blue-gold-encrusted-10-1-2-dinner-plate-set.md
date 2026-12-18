@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-11"
 shopUrl: https://shop.garygermer.com/products/limoges-10-1-2-dinner-plate-set-of-4
 price: "$350.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/tandv-limoges-raynaud-conde-cobalt-blue-gold-encrusted-10-1-2-dinner-plate-set/tandv-limoges-raynaud-conde-cobalt-blue-gold-encrusted-10-1-2-dinner-plate-set-01-900.webp
   srcset900: /assets/images/blog/tandv-limoges-raynaud-conde-cobalt-blue-gold-encrusted-10-1-2-dinner-plate-set/tandv-limoges-raynaud-conde-cobalt-blue-gold-encrusted-10-1-2-dinner-plate-set-01-900.webp
