@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-13"
 shopUrl: https://shop.garygermer.com/products/herend-porcelain-scattered-flowers-serving-tray-platter
 price: "$250.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/herend-porcelain-mille-fleurs-thousand-flowers-pink-ribbon-serving-tray-platter/herend-porcelain-mille-fleurs-thousand-flowers-pink-ribbon-serving-tray-platter-01-900.webp
   srcset900: /assets/images/blog/herend-porcelain-mille-fleurs-thousand-flowers-pink-ribbon-serving-tray-platter/herend-porcelain-mille-fleurs-thousand-flowers-pink-ribbon-serving-tray-platter-01-900.webp
