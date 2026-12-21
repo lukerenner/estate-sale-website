@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-20"
 shopUrl: https://shop.garygermer.com/products/c-linford
 price: "$1295.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/charles-chas-linford-19thc-landscape-oil-painting-signed-in-original-gilt-frame/charles-chas-linford-19thc-landscape-oil-painting-signed-in-original-gilt-frame-01-900.webp
   srcset900: /assets/images/blog/charles-chas-linford-19thc-landscape-oil-painting-signed-in-original-gilt-frame/charles-chas-linford-19thc-landscape-oil-painting-signed-in-original-gilt-frame-01-900.webp

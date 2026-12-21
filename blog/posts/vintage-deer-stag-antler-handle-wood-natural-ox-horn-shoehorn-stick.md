@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-01"
 shopUrl: https://shop.garygermer.com/products/deer-stag-antler-handle-wood-shoehorn-stick
 price: "$95.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/vintage-deer-stag-antler-handle-wood-natural-ox-horn-shoehorn-stick/vintage-deer-stag-antler-handle-wood-natural-ox-horn-shoehorn-stick-01-900.webp
   srcset900: /assets/images/blog/vintage-deer-stag-antler-handle-wood-natural-ox-horn-shoehorn-stick/vintage-deer-stag-antler-handle-wood-natural-ox-horn-shoehorn-stick-01-900.webp
