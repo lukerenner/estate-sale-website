@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-22"
 shopUrl: https://shop.garygermer.com/products/carved-blossom-bird-jade-sculpture-vase-on-wood-stand
 price: "$375.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/carved-jade-blossom-and-bird-brush-pot-or-sculptural-vase-with-custom-stand/carved-jade-blossom-and-bird-brush-pot-or-sculptural-vase-with-custom-stand-01-900.webp
   srcset900: /assets/images/blog/carved-jade-blossom-and-bird-brush-pot-or-sculptural-vase-with-custom-stand/carved-jade-blossom-and-bird-brush-pot-or-sculptural-vase-with-custom-stand-01-900.webp

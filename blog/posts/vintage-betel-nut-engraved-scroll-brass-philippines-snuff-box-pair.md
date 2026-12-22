@@ -16,7 +16,7 @@ source:
 publishDate: "2026-08-30"
 shopUrl: https://shop.garygermer.com/products/betel-nut-engraved-brass-box-pair
 price: "$65.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/vintage-betel-nut-engraved-scroll-brass-philippines-snuff-box-pair/vintage-betel-nut-engraved-scroll-brass-philippines-snuff-box-pair-01-900.webp
   srcset900: /assets/images/blog/vintage-betel-nut-engraved-scroll-brass-philippines-snuff-box-pair/vintage-betel-nut-engraved-scroll-brass-philippines-snuff-box-pair-01-900.webp
