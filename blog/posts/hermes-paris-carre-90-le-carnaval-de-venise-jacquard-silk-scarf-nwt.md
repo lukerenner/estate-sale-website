@@ -16,7 +16,7 @@ source:
 publishDate: "2026-10-23"
 shopUrl: https://shop.garygermer.com/products/hermes-paris-carre-90
 price: "$475.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/hermes-paris-carre-90-le-carnaval-de-venise-jacquard-silk-scarf-nwt/hermes-paris-carre-90-le-carnaval-de-venise-jacquard-silk-scarf-nwt-01-900.webp
   srcset900: /assets/images/blog/hermes-paris-carre-90-le-carnaval-de-venise-jacquard-silk-scarf-nwt/hermes-paris-carre-90-le-carnaval-de-venise-jacquard-silk-scarf-nwt-01-900.webp
