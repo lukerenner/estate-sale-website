@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-04"
 shopUrl: https://shop.garygermer.com/products/spode-christmas-tree-candy-serving-dish-england-s3324-l
 price: "$30.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/spode-christmas-tree-green-trim-candy-dish-england-s3324-l/spode-christmas-tree-green-trim-candy-dish-england-s3324-l-01-900.webp
   srcset900: /assets/images/blog/spode-christmas-tree-green-trim-candy-dish-england-s3324-l/spode-christmas-tree-green-trim-candy-dish-england-s3324-l-01-900.webp
