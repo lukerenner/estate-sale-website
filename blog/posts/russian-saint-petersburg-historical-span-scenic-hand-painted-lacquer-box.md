@@ -16,7 +16,7 @@ source:
 publishDate: "2026-10-30"
 shopUrl: https://shop.garygermer.com/products/russian-saint-petersburg-hand-painted-lacquer-box-2
 price: "$175.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/russian-saint-petersburg-historical-span-scenic-hand-painted-lacquer-box/russian-saint-petersburg-historical-span-scenic-hand-painted-lacquer-box-01-900.webp
   srcset900: /assets/images/blog/russian-saint-petersburg-historical-span-scenic-hand-painted-lacquer-box/russian-saint-petersburg-historical-span-scenic-hand-painted-lacquer-box-01-900.webp

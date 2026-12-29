@@ -1,16 +1,21 @@
 {
-  "ranAt": "2026-12-28T01:12:19.398Z",
+  "ranAt": "2026-12-29T02:29:08.959Z",
   "shop": {
     "created": [
-      "sister-mary-corita-kent-v-is-for-vibrations-signed-george-harrison-serigraph"
+      "wedgwood-ulander-gold-bone-china-bread-and-butter-6-plate-set-of-4",
+      "wedgwood-bone-china-ulander-black-bread-and-butter-plates-6-new-w-stickers-pair",
+      "tom-philabaum-reptilian-series-iridescent-art-glass-egg-sculpture-signed",
+      "cipullo-for-mikasa-amore-d-oro-stainless-gold-plate-6-1-8-teaspoon"
     ],
-    "updatedSold": [],
+    "updatedSold": [
+      "chinese-famille-rose-mandarin-porcelain-8-1-2-rectangular-dish.md",
+      "russian-saint-petersburg-historical-span-scenic-hand-painted-lacquer-box.md"
+    ],
     "updatedAvailable": [],
-    "soldUnknown": [
-      "dog-head-with-inset-eyes-carved-wood-cane.md"
-    ],
+    "soldUnknown": [],
     "skippedExisting": [
       "japanese-15-3-4-charger-plate",
+      "sister-corita-signed-print",
       "eliza-barchus-mountain-landscape-oil-painting-in-original-frame",
       "mcguire-carved-bench",
       "fischel-side-chair",
@@ -65,7 +70,6 @@
       "queen-plate-brazil-silverplate-reindeer-sleigh-centerpiece-bowl",
       "antique-chinese-red-lacquered-wood-brass-hinged-chest",
       "tiffany-sterling-silver-ring-gift-box",
-      "chinese-famille-rose-medallion-porcelain-8-1-2-rectangular-dish",
       "chinese-famille-rose-porcelain-fruit-flower-octagonal-bowl",
       "bronze-shiva-sculpture",
       "antique-stephen-folch-ironstone-china-bowl-with-lid",
@@ -178,7 +182,6 @@
       "larry-braden-manuel-catch-me-if-you-can-bronze-fishing-sculpture",
       "martin-yeoman-english-strip-pub-oil-painting",
       "clean-wwii-u-s-navy-31-spyglass-1942-qm-mark-i-16-power-bu-ships-telescope",
-      "russian-saint-petersburg-hand-painted-lacquer-box-2",
       "russian-ivan-aivazovsky-ship-at-sea-at-night-hand-painted-lacquer-box"
     ]
   },

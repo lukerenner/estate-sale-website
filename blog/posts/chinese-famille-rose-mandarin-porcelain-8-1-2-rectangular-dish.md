@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-06"
 shopUrl: https://shop.garygermer.com/products/chinese-famille-rose-medallion-porcelain-8-1-2-rectangular-dish
 price: "$250.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/chinese-famille-rose-mandarin-porcelain-8-1-2-rectangular-dish/chinese-famille-rose-mandarin-porcelain-8-1-2-rectangular-dish-01-900.webp
   srcset900: /assets/images/blog/chinese-famille-rose-mandarin-porcelain-8-1-2-rectangular-dish/chinese-famille-rose-mandarin-porcelain-8-1-2-rectangular-dish-01-900.webp
