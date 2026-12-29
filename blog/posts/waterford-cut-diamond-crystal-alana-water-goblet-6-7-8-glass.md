@@ -16,7 +16,7 @@ source:
 publishDate: "2026-10-08"
 shopUrl: https://shop.garygermer.com/products/waterford-cut-diamond-crystal-alana-water-goblet-6-7-8-glass
 price: "$20.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/waterford-cut-diamond-crystal-alana-water-goblet-6-7-8-glass/waterford-cut-diamond-crystal-alana-water-goblet-6-7-8-glass-01-900.webp
   srcset900: /assets/images/blog/waterford-cut-diamond-crystal-alana-water-goblet-6-7-8-glass/waterford-cut-diamond-crystal-alana-water-goblet-6-7-8-glass-01-900.webp

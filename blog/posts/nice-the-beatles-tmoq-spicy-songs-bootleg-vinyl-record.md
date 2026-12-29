@@ -16,7 +16,7 @@ source:
 publishDate: "2026-09-16"
 shopUrl: https://shop.garygermer.com/products/nice-the-beatles-back-in-the-saddle-a-collection-eighth-amendment-bootleg-vinyl-record-copy-copy-copy-copy-copy
 price: "$75.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/nice-the-beatles-tmoq-spicy-songs-bootleg-vinyl-record/nice-the-beatles-tmoq-spicy-songs-bootleg-vinyl-record-01-900.webp
   srcset900: /assets/images/blog/nice-the-beatles-tmoq-spicy-songs-bootleg-vinyl-record/nice-the-beatles-tmoq-spicy-songs-bootleg-vinyl-record-01-900.webp

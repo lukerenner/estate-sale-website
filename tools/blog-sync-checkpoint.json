@@ -1,20 +1,26 @@
 {
-  "ranAt": "2026-12-29T02:29:08.959Z",
+  "ranAt": "2026-12-29T23:38:04.011Z",
   "shop": {
     "created": [
-      "wedgwood-ulander-gold-bone-china-bread-and-butter-6-plate-set-of-4",
-      "wedgwood-bone-china-ulander-black-bread-and-butter-plates-6-new-w-stickers-pair",
-      "tom-philabaum-reptilian-series-iridescent-art-glass-egg-sculpture-signed",
-      "cipullo-for-mikasa-amore-d-oro-stainless-gold-plate-6-1-8-teaspoon"
+      "cipullo-mikasa-amore-d-oro-stainless-gold-plated-4pc-serving-spoon-and-fork-set",
+      "antique-east-asian-carved-chest-with-brass-hardware",
+      "four-drawer-vintage-wooden-dresser-with-bobbin-detail",
+      "antique-carved-gothic-coffer-or-chest-with-wrought-iron-hardware"
     ],
     "updatedSold": [
-      "chinese-famille-rose-mandarin-porcelain-8-1-2-rectangular-dish.md",
-      "russian-saint-petersburg-historical-span-scenic-hand-painted-lacquer-box.md"
+      "nice-the-beatles-tmoq-spicy-songs-bootleg-vinyl-record.md",
+      "tom-philabaum-reptilian-series-iridescent-art-glass-egg-sculpture-signed.md",
+      "waterford-cut-diamond-crystal-alana-water-goblet-6-7-8-glass.md"
     ],
     "updatedAvailable": [],
-    "soldUnknown": [],
+    "soldUnknown": [
+      "deruta-orvieto-italian-blue-and-white-maiolica-pottery-small-lidded-trinket-dish.md"
+    ],
     "skippedExisting": [
       "japanese-15-3-4-charger-plate",
+      "wedgwood-ulander-gold-bone-china-bread-butter-6plate-set-of-4",
+      "wedgwood-bone-china-ulander-black-bread-butter-6-plate",
+      "cipullo-for-mikasa-stainless-spoon",
       "sister-corita-signed-print",
       "eliza-barchus-mountain-landscape-oil-painting-in-original-frame",
       "mcguire-carved-bench",

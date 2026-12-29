@@ -16,7 +16,7 @@ source:
 publishDate: "2026-12-28"
 shopUrl: https://shop.garygermer.com/products/tom-philabaum-reptilian-series-iridescent-art-glass-egg-sculpture
 price: "$225.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/tom-philabaum-reptilian-series-iridescent-art-glass-egg-sculpture-signed/tom-philabaum-reptilian-series-iridescent-art-glass-egg-sculpture-signed-01-900.webp
   srcset900: /assets/images/blog/tom-philabaum-reptilian-series-iridescent-art-glass-egg-sculpture-signed/tom-philabaum-reptilian-series-iridescent-art-glass-egg-sculpture-signed-01-900.webp
