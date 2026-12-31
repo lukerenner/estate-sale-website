@@ -16,7 +16,7 @@ source:
 publishDate: "2026-09-10"
 shopUrl: https://shop.garygermer.com/products/waterford-crystal-lismore-diamond-platinum-iced-tea-glass-pair-unused-in-box
 price: "$150.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/waterford-crystal-lismore-diamond-platinum-iced-tea-glass-pair-unused-in-box/waterford-crystal-lismore-diamond-platinum-iced-tea-glass-pair-unused-in-box-01-900.webp
   srcset900: /assets/images/blog/waterford-crystal-lismore-diamond-platinum-iced-tea-glass-pair-unused-in-box/waterford-crystal-lismore-diamond-platinum-iced-tea-glass-pair-unused-in-box-01-900.webp

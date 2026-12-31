@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-14"
 shopUrl: https://shop.garygermer.com/products/kenneth-george-cole-pottery-sanford-nc-organic-earthy-green-blue-bowl
 price: "$75.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/kenneth-george-cole-pottery-sanford-nc-organic-earthy-green-and-blue-bowl/kenneth-george-cole-pottery-sanford-nc-organic-earthy-green-and-blue-bowl-01-900.webp
   srcset900: /assets/images/blog/kenneth-george-cole-pottery-sanford-nc-organic-earthy-green-and-blue-bowl/kenneth-george-cole-pottery-sanford-nc-organic-earthy-green-and-blue-bowl-01-900.webp
