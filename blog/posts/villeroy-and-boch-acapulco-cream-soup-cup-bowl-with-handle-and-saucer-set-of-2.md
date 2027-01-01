@@ -16,7 +16,7 @@ source:
 publishDate: "2026-11-15"
 shopUrl: https://shop.garygermer.com/products/villeroy-boch-acapulco-cream-soup-cup-saucer
 price: "$70.00"
-sold: false
+sold: true
 heroImage:
   src: /assets/images/blog/villeroy-and-boch-acapulco-cream-soup-cup-bowl-with-handle-and-saucer-set-of-2/villeroy-and-boch-acapulco-cream-soup-cup-bowl-with-handle-and-saucer-set-of-2-01-900.webp
   srcset900: /assets/images/blog/villeroy-and-boch-acapulco-cream-soup-cup-bowl-with-handle-and-saucer-set-of-2/villeroy-and-boch-acapulco-cream-soup-cup-bowl-with-handle-and-saucer-set-of-2-01-900.webp
