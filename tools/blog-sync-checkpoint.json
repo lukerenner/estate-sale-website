@@ -1,16 +1,14 @@
 {
-  "ranAt": "2027-01-01T02:22:00.970Z",
+  "ranAt": "2027-01-02T00:05:25.607Z",
   "shop": {
-    "created": [
-      "cipullo-for-mikasa-amore-d-oro-stainless-gold-plated-7-5-8-oval-tablespoon-set",
-      "vintage-qing-slatted-wood-pantry-cabinet"
-    ],
-    "updatedSold": [
-      "villeroy-and-boch-acapulco-cream-soup-cup-bowl-with-handle-and-saucer-set-of-2.md"
-    ],
+    "created": [],
+    "updatedSold": [],
     "updatedAvailable": [],
-    "soldUnknown": [],
+    "soldUnknown": [
+      "deer-stag-head-carved-wood-handle-vintage-walking-stick-cane.md"
+    ],
     "skippedExisting": [
+      "cipullo-for-mikasa-amore-doro-stainless-18k-gold-plate-tablespoon",
       "cipullo-for-mikasa-amore-doro-stainless-18k-gold-plate-fork",
       "japanese-15-3-4-charger-plate",
       "cipullo-mikasa-amore-doro-stainless-gold-serving-set-of-4",
@@ -40,6 +38,7 @@
       "mcm-chair",
       "small-shelf",
       "butterfly-hardware-cabinet",
+      "tall-brown-cabinet-with-slated-wood",
       "cabinet-with-glass-doors-and-embossed-leather",
       "dresser",
       "wooden-table-with-trestle-base-and-hexagonal-pattern",
